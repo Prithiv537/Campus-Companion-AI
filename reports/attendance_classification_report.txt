@@ -1,0 +1,18 @@
+============================================================
+CAMPUS COMPANION AI - ATTENDANCE RISK PREDICTOR
+Model: Random Forest
+============================================================
+
+Accuracy: 0.8600
+
+Classification Report:
+------------------------------------------------------------
+              precision    recall  f1-score   support
+
+           0       0.88      0.84      0.86        43
+           1       0.92      0.92      0.92        25
+           2       0.79      0.84      0.82        32
+
+    accuracy                           0.86       100
+   macro avg       0.86      0.87      0.87       100
+weighted avg       0.86      0.86      0.86       100

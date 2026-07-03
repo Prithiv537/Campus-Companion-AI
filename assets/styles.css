@@ -1,0 +1,284 @@
+/*
+ * Campus Companion AI - Custom Styles
+ *
+ * This stylesheet defines custom CSS styles for the Campus Companion AI
+ * Streamlit application. It overrides default Streamlit theming to provide
+ * a consistent, modern, and campus-friendly visual appearance.
+ */
+
+/* === Global Styles === */
+
+/* Main content area */
+.main {
+    padding: 1rem 2rem;
+}
+
+/* === Sidebar === */
+.sidebar .sidebar-content {
+    background-color: #f0f2f6;
+}
+
+.sidebar-section {
+    padding: 0.5rem 0;
+}
+
+.sidebar-footer {
+    position: fixed;
+    bottom: 1rem;
+    left: 1rem;
+    right: 1rem;
+    font-size: 0.8rem;
+    color: #888;
+    text-align: center;
+}
+
+/* === Dashboard Title === */
+.dashboard-title {
+    text-align: center;
+    padding: 2rem 0 0.5rem 0;
+}
+
+.dashboard-title h1 {
+    font-size: 2.8rem;
+    color: #1a1a2e;
+    margin-bottom: 0.3rem;
+    font-weight: 800;
+}
+
+.dashboard-title .subtitle {
+    font-size: 1.2rem;
+    color: #6c757d;
+    font-weight: 400;
+    margin-bottom: 1.5rem;
+}
+
+.dashboard-description {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 2rem auto;
+    font-size: 1.05rem;
+    color: #495057;
+    line-height: 1.7;
+}
+
+/* === Info Cards === */
+.info-card {
+    background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+    border-radius: 16px;
+    padding: 1.8rem 1.5rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    border: 1px solid #e9ecef;
+    height: 100%;
+    text-align: center;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+    border-color: #dee2e6;
+}
+
+.info-card .card-icon {
+    font-size: 2.8rem;
+    margin-bottom: 0.8rem;
+}
+
+.info-card h3 {
+    font-size: 1.3rem;
+    color: #1a1a2e;
+    font-weight: 700;
+    margin-bottom: 0.8rem;
+}
+
+.info-card p {
+    font-size: 0.95rem;
+    color: #6c757d;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+/* === Metric Cards === */
+.metric-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+    transition: transform 0.2s ease-in-out;
+    border: 1px solid #f0f0f0;
+}
+
+.metric-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* === Buttons === */
+.stButton>button {
+    border-radius: 10px;
+    font-weight: 600;
+    padding: 0.6rem 1.8rem;
+    transition: all 0.2s ease;
+    border: none;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+.stButton>button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+/* === Info Boxes === */
+.stAlert {
+    border-radius: 10px;
+    border-left-width: 5px;
+    padding: 1rem 1.2rem;
+}
+
+/* === Success / Warning / Error boxes === */
+.stSuccess,
+.stInfo,
+.stWarning,
+.stError {
+    border-radius: 10px;
+    padding: 1rem 1.2rem;
+}
+
+/* === Headers === */
+h1,
+h2,
+h3,
+h4 {
+    color: #1a1a2e;
+    font-weight: 700;
+}
+
+h1 {
+    font-size: 2.4rem;
+    margin-bottom: 1rem;
+    letter-spacing: -0.5px;
+}
+
+h2 {
+    font-size: 1.7rem;
+    margin-top: 1.5rem;
+    margin-bottom: 0.8rem;
+    letter-spacing: -0.3px;
+}
+
+h3 {
+    font-size: 1.3rem;
+    margin-top: 1.2rem;
+    margin-bottom: 0.6rem;
+}
+
+/* === Dividers === */
+hr {
+    margin: 2rem 0;
+    border: 0;
+    height: 1px;
+    background: linear-gradient(to right, transparent, #dee2e6, transparent);
+}
+
+/* === DataFrames === */
+.dataframe {
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #e9ecef;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+/* === Expander === */
+.streamlit-expanderHeader {
+    font-weight: 600;
+    color: #1a1a2e;
+    border-radius: 8px;
+}
+
+.streamlit-expander {
+    border-radius: 10px;
+    border: 1px solid #e9ecef;
+}
+
+/* === Footer === */
+.app-footer {
+    text-align: center;
+    padding: 2.5rem 0 1rem 0;
+    margin-top: 3rem;
+    border-top: 1px solid #e9ecef;
+    color: #6c757d;
+    font-size: 0.85rem;
+    line-height: 1.8;
+}
+
+.app-footer .footer-title {
+    font-weight: 700;
+    color: #1a1a2e;
+    font-size: 0.95rem;
+}
+
+/* === Sidebar Developer Info === */
+.dev-info {
+    background: linear-gradient(135deg, #667eea15 0%, #764ba215 100%);
+    border-radius: 10px;
+    padding: 1rem;
+    margin: 0.5rem 0;
+    border: 1px solid #e9ecef;
+}
+
+.dev-info p {
+    margin-bottom: 0.3rem;
+    font-size: 0.85rem;
+    color: #495057;
+}
+
+/* === Version Badge === */
+.version-badge {
+    display: inline-block;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 0.2rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* === Section Divider === */
+.section-divider {
+    margin: 2.5rem 0;
+    border: 0;
+    height: 2px;
+    background: linear-gradient(to right, transparent, #667eea40, transparent);
+}
+
+/* === Card Container === */
+.card-container {
+    display: flex;
+    gap: 1.5rem;
+    margin: 1.5rem 0;
+}
+
+/* === Responsive === */
+@media (max-width: 768px) {
+    .main {
+        padding: 0.5rem 1rem;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    h2 {
+        font-size: 1.4rem;
+    }
+
+    .dashboard-title h1 {
+        font-size: 2rem;
+    }
+
+    .info-card {
+        padding: 1.2rem 1rem;
+    }
+}

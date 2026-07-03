@@ -1,0 +1,51 @@
+# Campus Companion AI - .gitignore
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# --- Virtual Environment ---
+venv/
+env/
+.venv/
+.env/
+
+# --- IDE & Editor ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# --- Streamlit ---
+.streamlit/secrets.toml
+
+# --- Data ---
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# --- Models ---
+saved_models/*
+!saved_models/.gitkeep
+
+# --- Notebooks ---
+notebooks/.ipynb_checkpoints/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Logs ---
+*.log
+
+# --- OS Files ---
+Thumbs.db
+Desktop.ini

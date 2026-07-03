@@ -1,0 +1,18 @@
+============================================================
+CAMPUS COMPANION AI - LIBRARY STATUS PREDICTOR
+Model: Random Forest
+============================================================
+
+Accuracy: 0.7700
+
+Classification Report:
+------------------------------------------------------------
+              precision    recall  f1-score   support
+
+           0       0.80      0.95      0.87        58
+           1       0.70      0.54      0.61        13
+           2       0.71      0.52      0.60        29
+
+    accuracy                           0.77       100
+   macro avg       0.74      0.67      0.69       100
+weighted avg       0.76      0.77      0.76       100
