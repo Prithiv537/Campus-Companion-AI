@@ -1,4 +1,7 @@
 # 🎓 Campus Companion AI
+## 🚀 Live Demo
+
+https://campus-companion-ai-z5xuwey4dappdbv7bzmywvk.streamlit.app/
 
 **AI-powered Smart Campus Prediction System**
 
